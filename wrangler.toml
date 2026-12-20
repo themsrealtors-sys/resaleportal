@@ -1,0 +1,15 @@
+name = "portal"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ms-realtors-portal"
+database_id = "0991ec1e-644b-422e-9380-dbf5d3c37d35"
+
+# Photo and video storage (R2). Remove the leading "# " from the next 3 lines
+# once R2 is enabled in your Cloudflare account and the bucket exists.
+# [[r2_buckets]]
+# binding = "MEDIA"
+# bucket_name = "ms-realtors-media"
